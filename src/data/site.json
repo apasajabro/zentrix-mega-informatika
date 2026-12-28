@@ -1,0 +1,28 @@
+{
+  "name": "Zentrix Mega Informatika",
+  "theme": "zentrix",
+  "menu": "Page index",
+  "description": "Custom Android software built around defined scope, testing and release documentation.",
+  "navigation": [
+    {
+      "label": "Development",
+      "href": "/development/"
+    },
+    {
+      "label": "Game Publishing",
+      "href": "/publishing/"
+    },
+    {
+      "label": "Company",
+      "href": "/company/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    },
+    {
+      "label": "Privacy Center",
+      "href": "/privacy-center/"
+    }
+  ]
+}
