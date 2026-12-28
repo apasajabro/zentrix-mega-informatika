@@ -1,7 +1,8 @@
 ---
+import { sitePath } from '../lib/site-path';
 import Site from '../layouts/Site.astro';
 
 ---
 <Site title="Company">
-<article class="article"><h1>Zentrix Mega Informatika</h1><p class="lead">Custom Android software built around defined scope, testing and release documentation.</p><h2>How we approach Android projects</h2><p>Document requirements, implement Android features and test the release candidate against an agreed scope.</p><p>Run device compatibility checks and prepare game packages, release notes and distribution materials.</p><a class="button" href="/contact/">Contact the company</a></article>
+<article class="article"><h1>Zentrix Mega Informatika</h1><p class="lead">Custom Android software built around defined scope, testing and release documentation.</p><h2>How we approach Android projects</h2><p>Document requirements, implement Android features and test the release candidate against an agreed scope.</p><p>Run device compatibility checks and prepare game packages, release notes and distribution materials.</p><a class="button" href={sitePath('/contact/')}>Contact the company</a></article>
 </Site>
